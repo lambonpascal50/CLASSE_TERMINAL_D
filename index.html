@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La classe de Terminale D</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+    <img src="images/pascal.png" alt="Photo de Pascal" class="photo-pascal">
+
+    <h1>LA CLASSE DE TERMINALE D</h1>
+
+    <p>Bienvenue dans notre espace de quiz !</p>
+
+</header>
+
+    <main>
+        <button id="retour-accueil" onclick="retourAccueil()">
+    RETOUR À L'ACCUEIL
+</button>
+        <section id="identification">
+            <h2>Identifie-toi</h2>
+
+            <input
+                type="text"
+                id="recherche"
+                placeholder="Recherche ton nom..."
+            >
+
+            <div id="liste-eleves"></div>
+        </section>
+
+        <section id="verification" hidden>
+            <h2>Vérification</h2>
+            <p>ENTREZ LE PRÉNOM DE LAMBON</p>
+
+            <input type="text" id="reponse-prenom">
+            <button onclick="verifierPrenom()">Valider</button>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="quiz" hidden>
+            <h2>Félicitations !</h2>
+            <p>Tu viens d'accéder aux quiz de Pascal.</p>
+
+            <div id="niveaux"></div>
+
+<div id="zone-question"></div>
+
+<div id="score"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
